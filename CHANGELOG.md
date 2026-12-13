@@ -2,6 +2,8 @@
 
 ## not released
 
+- Fix: Croatian translation (hr_HR) in locales #102
+
 ## v1.5.1 (2025-12-31)
 
 - Fix: Joplin versions without multiple instances support
@@ -22,9 +24,11 @@
 ## v1.4.4 (2025-05-05)
 
 - Add: Added Slovak language #89
-- Add: Translation option `settings.section.label` to translate the plugin setting section label
+- Add: Translation option `settings.section.label` to translate the plugin
+  setting section label
 - Update: German translation
-- Fix: `Command on Backup finish`, It was not waited for completion of the command (Some log output could be missed)
+- Fix: `Command on Backup finish`, It was not waited for completion of the
+  command (Some log output could be missed)
 
 ## v1.4.3 (2025-04-27)
 
@@ -36,7 +40,8 @@
 
 ## v1.4.1 (2024-03-10)
 
-- Fix: Don't show `There is no Data to export` on empty profiles and automatic backups #71
+- Fix: Don't show `There is no Data to export` on empty profiles and automatic
+  backups #71
 
 ## v1.4.0 (2024-02-22)
 
@@ -46,7 +51,8 @@
 
 ## v1.3.6 (2024-01-11)
 
-- Add: Screenshots / icon for [https://joplinapp.org/plugins/](https://joplinapp.org/plugins/)
+- Add: Screenshots / icon for
+  [https://joplinapp.org/plugins/](https://joplinapp.org/plugins/)
 
 ## v1.3.5 (2023-12-26)
 
@@ -54,13 +60,16 @@
 
 ## v1.3.4 (2023-12-04)
 
-- Fix: #61 On Jex backup, do not overwrite already exported notebooks if the notebooks name differs only in special characters
-- Fix: #62 Better error message if the Joplin profile directory is set as backup path
+- Fix: #61 On Jex backup, do not overwrite already exported notebooks if the
+  notebooks name differs only in special characters
+- Fix: #62 Better error message if the Joplin profile directory is set as backup
+  path
 - Update en_US translation by @montoner0
 
 ## v1.3.3 (2023-07-08)
 
-- Add: Workaround for bug #132 with `"` (double quotes) in the password where zip files with such a password can no longer be opened
+- Add: Workaround for bug #132 with `"` (double quotes) in the password where
+  zip files with such a password can no longer be opened
 
 ## v1.3.2 (2023-06-02)
 
@@ -77,34 +86,50 @@
 ## v1.2.2 (2023-01-06)
 
 - Fix: `moveLogFile: ENOTDIR: not a directory` for certain backup settings
-- Add: DirectoryPath selector for backup path and tmp. export path selection on Joplin >= v2.10.4
+- Add: DirectoryPath selector for backup path and tmp. export path selection on
+  Joplin >= v2.10.4
 
 ## v1.2.1 (2022-12-10)
 
-- Fix: #47 Suppress repeating error message during automatic execution if the backup path is not accessible
-- Fix: #48 File already exists when a RAW or MD Frontmatter backup with no revisions is made
+- Fix: #47 Suppress repeating error message during automatic execution if the
+  backup path is not accessible
+- Fix: #48 File already exists when a RAW or MD Frontmatter backup with no
+  revisions is made
 
 ## v1.2.0 (2022-11-20)
 
-- Add: Option to select export format between JEX, MD with Frontmatter and RAW (Only supported with Joplin > 2.9.12)
-- Add: `Command on Backup finish` to execute a script/program when the backup is finished
+- Add: Option to select export format between JEX, MD with Frontmatter and RAW
+  (Only supported with Joplin > 2.9.12)
+- Add: `Command on Backup finish` to execute a script/program when the backup is
+  finished
 
 ## v1.1.1 (2022-07-27)
 
 - Fix: #45 Error message when deleting old ZIP backupsets
-- Disable Joplin DirectoryPath selector and use string input again because of several bugs [#6692](https://github.com/laurent22/joplin/issues/6692) and [#6693](https://github.com/laurent22/joplin/issues/6693)
-- Fix: #40 Delete existing temporary zip file to prevent adding files to an old aborted backup
+- Disable Joplin DirectoryPath selector and use string input again because of
+  several bugs [#6692](https://github.com/laurent22/joplin/issues/6692) and
+  [#6693](https://github.com/laurent22/joplin/issues/6693)
+- Fix: #40 Delete existing temporary zip file to prevent adding files to an old
+  aborted backup
 
 ## v1.1.0 (2022-07-11)
 
-- Improved: The default setting for `Single JEX` is now `true` (Create only one JEX backup file) to prevent the loss of internal notelinks during a restore. Joplin Discourse: [Lost all connections of my notes](https://discourse.joplinapp.org/t/lost-all-connections-of-my-notes/25464)
-- Improved: Create a sub folder `JoplinBackup` in the configured `Backup path` (Only for new installations).
-- Improved: Use new Joplin DirectoryPath selector for path selection. Not supported in Joplin >= v2.9.1, non-compatible Joplin versions still use a text input field.
-- Add: Backup all installed Joplin plugins (Only the jpl files, no plugin settings!)
+- Improved: The default setting for `Single JEX` is now `true` (Create only one
+  JEX backup file) to prevent the loss of internal notelinks during a restore.
+  Joplin Discourse:
+  [Lost all connections of my notes](https://discourse.joplinapp.org/t/lost-all-connections-of-my-notes/25464)
+- Improved: Create a sub folder `JoplinBackup` in the configured `Backup path`
+  (Only for new installations).
+- Improved: Use new Joplin DirectoryPath selector for path selection. Not
+  supported in Joplin >= v2.9.1, non-compatible Joplin versions still use a text
+  input field.
+- Add: Backup all installed Joplin plugins (Only the jpl files, no plugin
+  settings!)
 
 ## v1.0.5 (2021-12-05)
 
-- Fix: #28 No message was displayed that the backup is finished when starting manually
+- Fix: #28 No message was displayed that the backup is finished when starting
+  manually
 - Improved: #25 Check `Backup set name` for invalid characters
 
 ## v1.0.4 [pre-release] (2021-08-28)
@@ -113,7 +138,8 @@
 
 ## v1.0.3 (2021-08-11)
 
-- Fix: #19 Backups failed from Joplin version v2.2.5 and higher, due to the removed template function
+- Fix: #19 Backups failed from Joplin version v2.2.5 and higher, due to the
+  removed template function
 
 ## v1.0.2 (2021-07-19)
 
@@ -137,12 +163,14 @@ Release for Joplin plugin manager
 - Add: Relative path could be used for `Backup Path`
 - Fix: An error with `Only on change`, which was not working properly
 - Add: Option to create zip archive
-- Add: Option to specify the `Backup set name` if multiple backups are to be keep.
+- Add: Option to specify the `Backup set name` if multiple backups are to be
+  keep.
 
 ## v0.5.3 (2021-04-03)
 
 - Add: Backup settings.json
-- Optimize: #7 Better error message when a backup is created twice in a row in the same minute
+- Optimize: #7 Better error message when a backup is created twice in a row in
+  the same minute
 
 ## v0.5.2 (2021-02-13)
 
