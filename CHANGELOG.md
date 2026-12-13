@@ -4,6 +4,7 @@
 
 - Fix: Croatian translation (hr_HR) in locales #102
 - Update: German translation (de_DE) #106
+- Add: Add retention policy setting (Advanced Settings) #110
 
 ## v1.5.1 (2025-12-31)
 
