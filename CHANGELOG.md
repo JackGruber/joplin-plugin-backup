@@ -2,6 +2,8 @@
 
 ## not released
 
+## v1.6.0 (2026-12-13)
+
 - Fix: Croatian translation (hr_HR) in locales #102
 - Update: German translation (de_DE) #106
 - Add: Add retention policy setting (Advanced Settings) #110
